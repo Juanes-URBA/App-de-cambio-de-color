@@ -1,0 +1,22 @@
+<div class="pantalla">
+
+  <div class="contenedor-general">
+
+    <div class="cuadro-grande"[style.background]="colorCentro">
+    </div>
+
+    <div class="rectangulos">
+
+      <app-button color="red"(seleccionado)="cambiarColor($event)"/>
+
+      <app-button color="blue"(seleccionado)="cambiarColor($event)"/>
+
+      <app-button color="green"(seleccionado)="cambiarColor($event)"/>
+     
+      <app-button color="yellow"(seleccionado)="cambiarColor($event)"/>
+
+    </div>
+
+  </div>
+
+</div>
